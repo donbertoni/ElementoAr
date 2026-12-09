@@ -752,6 +752,7 @@
         function closeCart() {
             document.getElementById('cart-modal').classList.add('opacity-0', 'pointer-events-none');
             const panel = document.getElementById('cart-panel');
+            if (panel.contains(document.activeElement)) document.activeElement.blur();
             panel.inert = true;
             panel.classList.add('translate-x-full');
         }
@@ -761,7 +762,7 @@
         });
 
         function goToCheckout() {
-            if (cart.length === 0) return;
+            if (cart.length === 0 || document.getElementById('cart-panel').inert) return;
             window.location.href = cart[0].checkoutUrl;
         }
     </script>
