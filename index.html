@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Aéreo: Uma Introdução ao Voo | Elemento Ar</title>
+    <meta name="description" content="Curso de Yoga Aéreo com Fernanda Lagni, fundadora do Elemento Ar em Florianópolis. Descomprima a coluna, ganhe flexibilidade e aprenda a voar com segurança, mesmo começando do zero.">
+    <meta name="theme-color" content="#22A7B0">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Elemento Ar">
+    <meta property="og:title" content="Yoga Aéreo: Uma Introdução ao Voo | Elemento Ar">
+    <meta property="og:description" content="Curso de Yoga Aéreo com Fernanda Lagni. Prática suspensa segura, do zero ao voo.">
+    <meta property="og:image" content="elemantoar1.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='92' fill='%23F4FCFC' stroke='%23D0F1F3' stroke-width='2'/%3E%3Cg stroke='%2322A7B0' stroke-width='12' fill='none' stroke-linecap='round'%3E%3Cpath d='M52 82C68 82 80 68 96 68C118 68 126 84 142 84C148 84 154 80 154 74C154 68 148 64 142 64'/%3E%3Cpath d='M46 102C64 102 74 88 92 88C114 88 124 104 140 104C148 104 154 98 154 92C154 86 148 82 140 82'/%3E%3Cpath d='M58 122C72 122 82 110 96 110C112 110 122 122 134 122C140 122 144 118 144 114'/%3E%3C/g%3E%3C/svg%3E">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        elemento: {
+                            cyan: '#32B5C3',
+                            teal: '#22A7B0',
+                            darkTeal: '#16838C',
+                            bgLight: '#F4FAFA',
+                            slate: '#13282D',
+                            gold: '#F59E0B'
+                        }
+                    },
+                    boxShadow: {
+                        'glow': '0 10px 30px -10px rgba(34, 167, 176, 0.3)',
+                        'card': '0 20px 40px -15px rgba(19, 40, 45, 0.07)'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        section[id] { scroll-margin-top: 84px; }
+        .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+        .reveal.is-visible { opacity: 1; transform: none; }
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+        details[open] .faq-icon { transform: rotate(45deg); }
+        .img-fallback { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: .5rem; min-height: 16rem; background: linear-gradient(135deg, #E6F7F8 0%, #C9EEF1 50%, #F4FAFA 100%); color: #16838C; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+        @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+    </style>
+</head>
+<body class="bg-elemento-bgLight text-elemento-slate antialiased selection:bg-elemento-cyan selection:text-white relative overflow-x-hidden">
+
+    <!-- LUZES DE FUNDO AMBIENTAIS -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[600px] pointer-events-none -z-10 overflow-hidden">
+        <div class="absolute -top-20 left-1/4 w-[500px] h-[500px] bg-teal-200/40 rounded-full blur-[120px]"></div>
+        <div class="absolute top-40 right-1/4 w-[400px] h-[400px] bg-cyan-200/30 rounded-full blur-[100px]"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-md border-b border-cyan-100/60 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between gap-4">
+            <a href="#inicio" class="flex items-center gap-3" aria-label="Elemento Ar - início">
+                <div class="p-1.5 bg-cyan-50 rounded-xl border border-cyan-100">
+                    <svg width="36" height="36" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="100" cy="100" r="92" fill="#F4FCFC" stroke="#D0F1F3" stroke-width="2"/>
+                        <g stroke="#22A7B0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M 52 82 C 68 82, 80 68, 96 68 C 118 68, 126 84, 142 84 C 148 84, 154 80, 154 74 C 154 68, 148 64, 142 64" />
+                            <path d="M 46 102 C 64 102, 74 88, 92 88 C 114 88, 124 104, 140 104 C 148 104, 154 98, 154 92 C 154 86, 148 82, 140 82" />
+                            <path d="M 58 122 C 72 122, 82 110, 96 110 C 112 110, 122 122, 134 122 C 140 122, 144 118, 144 114" />
+                        </g>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-xl font-extrabold tracking-tight text-elemento-slate block leading-none">elemento <span class="text-elemento-teal">ar</span></span>
+                    <span class="text-[10px] text-gray-400 uppercase tracking-widest font-bold">Yoga & Autocuidado</span>
+                </div>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-gray-600" aria-label="Navegação principal">
+                <a href="#beneficios" class="hover:text-elemento-teal transition">Benefícios</a>
+                <a href="#curso" class="hover:text-elemento-teal transition">O Curso</a>
+                <a href="#planos" class="hover:text-elemento-teal transition">Planos</a>
+                <a href="#sobre" class="hover:text-elemento-teal transition">Instrutora</a>
+                <a href="#faq" class="hover:text-elemento-teal transition">Dúvidas</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="#planos" class="hidden sm:inline-flex bg-elemento-slate hover:bg-black text-white text-xs font-bold py-2.5 px-5 rounded-full transition shadow-md">
+                    Garantir Vaga
+                </a>
+                <button onclick="toggleCart()" aria-label="Abrir resumo da inscrição" class="relative bg-white hover:bg-cyan-50 p-2.5 rounded-full text-elemento-darkTeal border border-cyan-100 transition shadow-sm">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                    </svg>
+                    <span id="cart-count" class="absolute -top-1 -right-1 bg-elemento-teal text-white text-[10px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center shadow-md">0</span>
+                </button>
+                <button id="menu-btn" onclick="toggleMenu()" aria-label="Abrir menu" aria-expanded="false" class="lg:hidden bg-white hover:bg-cyan-50 p-2.5 rounded-full text-elemento-darkTeal border border-cyan-100 transition shadow-sm">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- MENU MOBILE -->
+        <nav id="mobile-menu" class="hidden lg:hidden border-t border-cyan-100/60 bg-white/95" aria-label="Navegação mobile">
+            <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col text-sm font-semibold text-gray-700">
+                <a href="#beneficios" class="py-2.5 border-b border-gray-100">Benefícios</a>
+                <a href="#curso" class="py-2.5 border-b border-gray-100">O Curso</a>
+                <a href="#planos" class="py-2.5 border-b border-gray-100">Planos</a>
+                <a href="#sobre" class="py-2.5 border-b border-gray-100">Instrutora</a>
+                <a href="#faq" class="py-2.5">Dúvidas</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+    <!-- HERO -->
+    <section id="inicio" class="pt-12 pb-16 px-4 max-w-6xl mx-auto text-center relative">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-cyan-200/80 shadow-sm text-elemento-darkTeal text-xs font-bold uppercase tracking-wider mb-6">
+            <span class="w-2 h-2 rounded-full bg-elemento-teal animate-ping"></span>
+            Nova Turma Aberta • Vagas Limitadas
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-black text-elemento-slate tracking-tight mb-6 leading-[1.15]">
+            Yoga Aéreo: <br/>
+            <span class="bg-gradient-to-r from-elemento-darkTeal via-elemento-teal to-elemento-cyan bg-clip-text text-transparent">
+                Uma Introdução ao Voo
+            </span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto mb-8 leading-relaxed font-normal">
+            Experimente a sensação de gravidade zero, descomprima suas articulações e conquiste flexibilidade acelerada em uma prática suspensa segura, mesmo começando do zero.
+        </p>
+
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-8">
+            <a href="#planos" class="w-full sm:w-auto bg-gradient-to-r from-elemento-teal to-elemento-darkTeal hover:from-elemento-darkTeal hover:to-elemento-slate text-white font-extrabold py-4 px-9 rounded-2xl shadow-glow hover:shadow-xl transition-all transform hover:-translate-y-0.5 text-center flex items-center justify-center gap-2 text-base">
+                <span>Quero Começar Agora</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+            <a href="#conteudo" class="w-full sm:w-auto bg-white hover:bg-cyan-50/80 text-elemento-darkTeal font-bold py-4 px-8 rounded-2xl border border-cyan-200 transition text-center shadow-sm flex items-center justify-center gap-2">
+                <span>Ver Vídeo Demonstrativo</span>
+            </a>
+        </div>
+
+        <div class="pt-2 flex flex-wrap items-center justify-center gap-6 text-xs text-gray-500 font-medium">
+            <div class="flex items-center gap-2 bg-white/60 backdrop-blur-sm px-3 py-1.5 rounded-full border border-gray-200/60">
+                <span class="text-amber-400 font-bold">★★★★★</span>
+                <span class="text-elemento-slate font-bold">4.9/5</span>
+                <span>(350+ alunas)</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                <span>Acesso Imediato</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                <span>Garantia Incondicional de 7 Dias</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFÍCIOS -->
+    <section id="beneficios" class="py-16 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-12 reveal">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-50 border border-cyan-100 text-elemento-darkTeal text-xs font-bold uppercase tracking-wider mb-4">
+                <span>🌬️</span> Por que Yoga Aéreo
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-elemento-slate">O que o voo faz pelo seu corpo e mente</h2>
+            <p class="text-gray-600 mt-3 text-sm sm:text-base max-w-2xl mx-auto">O tecido sustenta parte do seu peso, permitindo posturas e inversões com menos impacto e muito mais liberdade.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="reveal bg-white rounded-3xl p-7 border border-cyan-100 shadow-card">
+                <div class="w-12 h-12 rounded-2xl bg-cyan-50 border border-cyan-100 flex items-center justify-center text-2xl mb-4">🦴</div>
+                <h3 class="text-lg font-extrabold mb-2">Descompressão da coluna</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">As inversões suspensas aliviam a pressão entre as vértebras e articulações acumulada no dia a dia.</p>
+            </div>
+            <div class="reveal bg-white rounded-3xl p-7 border border-cyan-100 shadow-card">
+                <div class="w-12 h-12 rounded-2xl bg-cyan-50 border border-cyan-100 flex items-center justify-center text-2xl mb-4">🤸‍♀️</div>
+                <h3 class="text-lg font-extrabold mb-2">Flexibilidade acelerada</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">Com o apoio do tecido, você alonga com mais amplitude e evolui mais rápido do que no solo.</p>
+            </div>
+            <div class="reveal bg-white rounded-3xl p-7 border border-cyan-100 shadow-card">
+                <div class="w-12 h-12 rounded-2xl bg-cyan-50 border border-cyan-100 flex items-center justify-center text-2xl mb-4">💪</div>
+                <h3 class="text-lg font-extrabold mb-2">Força e core ativo</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">Sustentar-se no ar trabalha abdômen, braços e costas de forma funcional e integrada.</p>
+            </div>
+            <div class="reveal bg-white rounded-3xl p-7 border border-cyan-100 shadow-card">
+                <div class="w-12 h-12 rounded-2xl bg-cyan-50 border border-cyan-100 flex items-center justify-center text-2xl mb-4">🧠</div>
+                <h3 class="text-lg font-extrabold mb-2">Alívio do estresse</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">A respiração consciente e o relaxamento suspenso acalmam a mente e melhoram o sono.</p>
+            </div>
+            <div class="reveal bg-white rounded-3xl p-7 border border-cyan-100 shadow-card">
+                <div class="w-12 h-12 rounded-2xl bg-cyan-50 border border-cyan-100 flex items-center justify-center text-2xl mb-4">🧘‍♀️</div>
+                <h3 class="text-lg font-extrabold mb-2">Consciência corporal</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">Equilíbrio, postura e controle dos movimentos, com base no Yoga e no Pilates Clássico.</p>
+            </div>
+            <div class="reveal bg-white rounded-3xl p-7 border border-cyan-100 shadow-card">
+                <div class="w-12 h-12 rounded-2xl bg-cyan-50 border border-cyan-100 flex items-center justify-center text-2xl mb-4">🛡️</div>
+                <h3 class="text-lg font-extrabold mb-2">Segurança em cada etapa</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">Progressão gradual, do primeiro contato com o tecido até as primeiras inversões.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- VÍDEO -->
+    <section id="conteudo" class="py-16 px-4 max-w-4xl mx-auto">
+        <div class="reveal bg-white rounded-3xl p-6 md:p-10 border border-cyan-100 shadow-card text-center relative overflow-hidden">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-50 border border-cyan-100 text-elemento-darkTeal text-xs font-bold uppercase tracking-wider mb-4">
+                <span>🎬</span> Experiência em Ação
+            </div>
+
+            <h2 class="text-2xl md:text-3xl font-extrabold text-elemento-slate mb-3">
+                Como Funciona a Prática Suspensa?
+            </h2>
+
+            <p class="text-gray-600 text-sm md:text-base max-w-xl mx-auto mb-8">
+                Assista à demonstração e veja como os movimentos no tecido reduzem a pressão vertebral e aumentam a flexibilidade:
+            </p>
+
+            <div class="relative w-full overflow-hidden rounded-2xl shadow-xl border border-gray-200 aspect-video mb-4 bg-slate-900">
+                <iframe
+                    class="absolute top-0 left-0 w-full h-full"
+                    src="https://www.youtube.com/embed/Y7MO8hGiRKI"
+                    title="45 min Aerial Yoga Hips Flow"
+                    frameborder="0"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <p class="text-xs text-gray-400 italic">
+                *Vídeo de demonstração para inspiração visual enquanto gravamos o material oficial.
+            </p>
+        </div>
+    </section>
+
+    <!-- O CURSO -->
+    <section id="curso" class="py-16 px-4 max-w-6xl mx-auto">
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-5 reveal lg:sticky lg:top-28">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-50 border border-cyan-100 text-elemento-darkTeal text-xs font-bold uppercase tracking-wider mb-4">
+                    <span>📚</span> O Curso
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-elemento-slate leading-tight mb-4">Do chão ao voo, passo a passo</h2>
+                <p class="text-gray-600 text-sm sm:text-base leading-relaxed mb-6">
+                    Um caminho completo e progressivo para você praticar em casa com autonomia e segurança, com aulas gravadas que você assiste quando e quantas vezes quiser.
+                </p>
+                <ul class="space-y-3 text-sm text-gray-700">
+                    <li class="flex items-start gap-3"><span class="mt-0.5 text-emerald-500 font-black">✓</span> Acesso vitalício às aulas</li>
+                    <li class="flex items-start gap-3"><span class="mt-0.5 text-emerald-500 font-black">✓</span> Certificado de conclusão incluso</li>
+                    <li class="flex items-start gap-3"><span class="mt-0.5 text-emerald-500 font-black">✓</span> Para iniciantes, sem experiência prévia</li>
+                    <li class="flex items-start gap-3"><span class="mt-0.5 text-emerald-500 font-black">✓</span> Garantia incondicional de 7 dias</li>
+                </ul>
+            </div>
+
+            <ol class="lg:col-span-7 space-y-4">
+                <li class="reveal bg-white rounded-3xl p-6 border border-cyan-100 shadow-card flex gap-5">
+                    <span class="shrink-0 w-11 h-11 rounded-2xl bg-gradient-to-br from-elemento-teal to-elemento-darkTeal text-white font-black flex items-center justify-center">01</span>
+                    <div>
+                        <h3 class="font-extrabold text-lg mb-1">Fundamentos e segurança</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Como instalar e ajustar o tecido, ancoragem, altura ideal e os cuidados antes de cada prática.</p>
+                    </div>
+                </li>
+                <li class="reveal bg-white rounded-3xl p-6 border border-cyan-100 shadow-card flex gap-5">
+                    <span class="shrink-0 w-11 h-11 rounded-2xl bg-gradient-to-br from-elemento-teal to-elemento-darkTeal text-white font-black flex items-center justify-center">02</span>
+                    <div>
+                        <h3 class="font-extrabold text-lg mb-1">Primeiro contato com o tecido</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Pegadas, apoios e posturas com os pés no chão para ganhar confiança e consciência corporal.</p>
+                    </div>
+                </li>
+                <li class="reveal bg-white rounded-3xl p-6 border border-cyan-100 shadow-card flex gap-5">
+                    <span class="shrink-0 w-11 h-11 rounded-2xl bg-gradient-to-br from-elemento-teal to-elemento-darkTeal text-white font-black flex items-center justify-center">03</span>
+                    <div>
+                        <h3 class="font-extrabold text-lg mb-1">Força, alongamento e flexibilidade</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Sequências que unem Yoga e Pilates Clássico para fortalecer o core e ampliar sua mobilidade.</p>
+                    </div>
+                </li>
+                <li class="reveal bg-white rounded-3xl p-6 border border-cyan-100 shadow-card flex gap-5">
+                    <span class="shrink-0 w-11 h-11 rounded-2xl bg-gradient-to-br from-elemento-teal to-elemento-darkTeal text-white font-black flex items-center justify-center">04</span>
+                    <div>
+                        <h3 class="font-extrabold text-lg mb-1">Suas primeiras inversões</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">A progressão gradual até ficar de cabeça para baixo com segurança e sentir a descompressão da coluna.</p>
+                    </div>
+                </li>
+                <li class="reveal bg-white rounded-3xl p-6 border border-cyan-100 shadow-card flex gap-5">
+                    <span class="shrink-0 w-11 h-11 rounded-2xl bg-gradient-to-br from-elemento-teal to-elemento-darkTeal text-white font-black flex items-center justify-center">05</span>
+                    <div>
+                        <h3 class="font-extrabold text-lg mb-1">Relaxamento suspenso</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Respiração e relaxamento dentro do tecido para encerrar a prática com leveza.</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- TABELA DE PLANOS -->
+    <section id="planos" class="py-16 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-14 reveal">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-elemento-slate">Escolha como Deseja Iniciar</h2>
+            <p class="text-gray-600 mt-2 text-sm sm:text-base">Equipamentos testados, certificado incluso e acesso vitalício.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8 items-stretch">
+
+            <div class="reveal bg-white rounded-3xl p-8 border border-gray-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-gray-400 block mb-2">Digital</span>
+                    <h3 class="text-2xl font-bold text-elemento-slate mb-2">Apenas o Curso</h3>
+                    <p class="text-xs text-gray-500 mb-6">Ideal para quem já possui o tecido ou deseja aprender toda a fundamentação online.</p>
+
+                    <div class="mb-6 bg-cyan-50/50 p-4 rounded-2xl border border-cyan-100/60">
+                        <span class="text-xs text-gray-400 line-through">R$ 149,90</span>
+                        <div class="text-4xl font-black text-elemento-slate mt-0.5">R$ 89,<span class="text-2xl">90</span></div>
+                        <span class="text-xs text-elemento-teal font-semibold">Pagamento único • Acesso Vitalício</span>
+                    </div>
+
+                    <ul class="space-y-2 text-sm text-gray-600 mb-8">
+                        <li class="flex gap-2"><span class="text-emerald-500 font-black">✓</span> Curso completo em vídeo</li>
+                        <li class="flex gap-2"><span class="text-emerald-500 font-black">✓</span> Certificado de conclusão</li>
+                        <li class="flex gap-2"><span class="text-emerald-500 font-black">✓</span> Acesso vitalício</li>
+                    </ul>
+                </div>
+
+                <button onclick="addToCart('curso')" class="w-full bg-cyan-50 hover:bg-cyan-100 text-elemento-darkTeal font-bold py-3.5 px-4 rounded-xl border border-cyan-200 transition">
+                    Garantir Apenas o Curso
+                </button>
+            </div>
+
+            <div class="reveal bg-white rounded-3xl p-8 border-2 border-elemento-teal shadow-card relative flex flex-col justify-between lg:-translate-y-3">
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-elemento-teal to-elemento-darkTeal text-white text-[11px] font-black uppercase tracking-widest px-4 py-1.5 rounded-full shadow-md whitespace-nowrap">
+                    Mais Vendido & Completo
+                </div>
+
+                <div>
+                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-elemento-teal block mb-2 mt-2">Experiência Prática</span>
+                    <h3 class="text-2xl font-extrabold text-elemento-slate mb-2">Curso + Kit Tecido</h3>
+                    <p class="text-xs text-gray-500 mb-6">Receba o tecido de yoga aéreo homologado com mosquetões e fita de ancoragem na sua casa.</p>
+
+                    <div class="mb-6 bg-teal-50/60 p-4 rounded-2xl border border-teal-100">
+                        <span class="text-xs text-gray-400 line-through">R$ 799,90</span>
+                        <div class="text-4xl font-black text-elemento-teal mt-0.5">R$ 649,<span class="text-2xl">90</span></div>
+                        <span class="text-xs text-gray-600 font-medium">Ou em até 12x no cartão de crédito</span>
+                    </div>
+
+                    <ul class="space-y-2 text-sm text-gray-600 mb-8">
+                        <li class="flex gap-2"><span class="text-emerald-500 font-black">✓</span> Tudo do plano Digital</li>
+                        <li class="flex gap-2"><span class="text-emerald-500 font-black">✓</span> Tecido homologado + mosquetões</li>
+                        <li class="flex gap-2"><span class="text-emerald-500 font-black">✓</span> Fita de ancoragem e manual</li>
+                    </ul>
+                </div>
+
+                <button onclick="addToCart('kit')" class="w-full bg-elemento-teal hover:bg-elemento-darkTeal text-white font-extrabold py-4 px-4 rounded-xl shadow-glow transition">
+                    Quero o Kit Completo
+                </button>
+            </div>
+
+            <div class="reveal bg-white rounded-3xl p-8 border border-gray-200/80 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-500 block mb-2">Exclusivo</span>
+                    <h3 class="text-2xl font-bold text-elemento-slate mb-2">Kit + Mentoria VIP</h3>
+                    <p class="text-xs text-gray-500 mb-6">Kit completo entregue em casa + 1 hora de aula individual ao vivo com a instrutora.</p>
+
+                    <div class="mb-6 bg-amber-50/40 p-4 rounded-2xl border border-amber-100">
+                        <span class="text-xs text-gray-400 line-through">R$ 950,00</span>
+                        <div class="text-4xl font-black text-elemento-slate mt-0.5">R$ 769,<span class="text-2xl">90</span></div>
+                        <span class="text-xs text-amber-700 font-semibold">Vagas restritas por mês</span>
+                    </div>
+
+                    <ul class="space-y-2 text-sm text-gray-600 mb-8">
+                        <li class="flex gap-2"><span class="text-emerald-500 font-black">✓</span> Tudo do plano Curso + Kit</li>
+                        <li class="flex gap-2"><span class="text-emerald-500 font-black">✓</span> 1h de aula individual ao vivo</li>
+                        <li class="flex gap-2"><span class="text-emerald-500 font-black">✓</span> Correções personalizadas</li>
+                    </ul>
+                </div>
+
+                <button onclick="addToCart('vip')" class="w-full bg-cyan-50 hover:bg-cyan-100 text-elemento-darkTeal font-bold py-3.5 px-4 rounded-xl border border-cyan-200 transition">
+                    Garantir Experiência VIP
+                </button>
+            </div>
+
+        </div>
+
+        <p class="text-center text-xs text-gray-400 mt-8">🔒 Pagamento seguro via Mercado Pago (Pix ou Cartão) • Garantia incondicional de 7 dias</p>
+    </section>
+
+    <!-- SOBRE A INSTRUTORA -->
+    <section id="sobre" class="py-16 px-4 max-w-5xl mx-auto space-y-12">
+        <div class="reveal bg-white rounded-3xl p-8 md:p-12 border border-cyan-100 shadow-card relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-cyan-100/40 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="grid md:grid-cols-12 gap-8 md:gap-12 items-center relative z-10">
+
+                <div class="md:col-span-5 flex flex-col items-center text-center">
+                    <div class="relative mb-4">
+                        <div class="w-48 h-48 md:w-56 md:h-56 rounded-full bg-gradient-to-tr from-elemento-teal via-elemento-cyan to-cyan-100 p-1.5 shadow-xl">
+                            <div class="w-full h-full rounded-full bg-cyan-50/80 flex items-center justify-center overflow-hidden relative">
+                                <img src="FernandaLagni.png" alt="Fernanda Lagni" class="w-full h-full object-cover" data-fallback="FL" loading="lazy">
+                            </div>
+                        </div>
+                        <span class="absolute bottom-2 right-2 bg-elemento-slate text-white text-[11px] font-extrabold px-3 py-1 rounded-full shadow-md border border-white">
+                            +5 Anos de Experiência
+                        </span>
+                    </div>
+
+                    <h3 class="text-xl font-extrabold text-elemento-slate">Fernanda Lagni</h3>
+                    <p class="text-xs text-elemento-teal font-bold tracking-wide uppercase mt-0.5">Fundadora do Elemento Ar</p>
+                    <p class="text-xs text-gray-400 mt-1 flex items-center justify-center gap-1">
+                        <svg class="w-3.5 h-3.5 text-gray-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
+                        Florianópolis • Santa Catarina
+                    </p>
+                </div>
+
+                <div class="md:col-span-7 space-y-4 text-gray-600 text-sm md:text-base leading-relaxed">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-50 border border-cyan-100 text-elemento-darkTeal text-xs font-bold uppercase tracking-wider">
+                        <span>🧘‍♀️</span> Quem Será sua Instrutora
+                    </div>
+
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-elemento-slate leading-tight">
+                        Referência em Yoga Aéreo no Brasil
+                    </h2>
+
+                    <p>
+                        <strong class="text-elemento-slate font-semibold">Fernanda Lagni</strong> é referência da modalidade Yoga Aéreo no Brasil, tendo ministrado aulas e práticas para centenas de alunas nos últimos 5 anos.
+                    </p>
+
+                    <p>
+                        Fundadora do estúdio <strong class="text-elemento-slate font-semibold">Elemento Ar</strong>, suas aulas presenciais acontecem em Florianópolis, Santa Catarina. Turmas on-line ficam disponíveis a cada semestre, atendendo praticantes de todo o país.
+                    </p>
+
+                    <p>
+                        Educadora física e instrutora de <strong class="text-elemento-slate font-semibold">Pilates Clássico</strong>, Fernanda traz em suas aulas práticas e posturas que desenvolvem corpo e mente, otimizando força, flexibilidade, alívio de dores e a sensação de poder que somente o voo pode proporcionar, com a segurança de métodos comprovados, funcionais e de progressão gradual.
+                    </p>
+
+                    <div class="pt-4 border-t border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="space-y-1.5">
+                            <span class="text-xs font-bold text-gray-400 block">Acompanhe nas redes:</span>
+                            <div class="flex flex-wrap gap-2">
+                                <a href="https://instagram.com/fernandalagni" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-cyan-50 hover:bg-cyan-100 text-elemento-darkTeal text-xs font-bold border border-cyan-100 transition">
+                                    <span>📸</span> @fernandalagni
+                                </a>
+                                <a href="https://instagram.com/elementoar_" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-cyan-50 hover:bg-cyan-100 text-elemento-darkTeal text-xs font-bold border border-cyan-100 transition">
+                                    <span>🕊️</span> @elementoar_
+                                </a>
+                            </div>
+                        </div>
+
+                        <a data-whatsapp="Olá! Gostaria de saber mais sobre as aulas de Yoga Aéreo" href="#" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 text-xs font-extrabold text-emerald-700 bg-emerald-50 hover:bg-emerald-100/80 px-4 py-3 rounded-xl border border-emerald-200/80 transition">
+                            <svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                            Converse com a gente no WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-10 pt-8 border-t border-cyan-100">
+                <h4 class="text-sm font-bold uppercase tracking-wider text-elemento-darkTeal mb-4 text-center">A Instrutora em Prática</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="rounded-2xl overflow-hidden shadow-md border border-cyan-100 max-h-96">
+                        <img src="elemantoar1.png" alt="Instrutora em postura de Yoga Aéreo 1" class="w-full h-full object-cover" data-fallback="Foto em breve" loading="lazy">
+                    </div>
+                    <div class="rounded-2xl overflow-hidden shadow-md border border-cyan-100 max-h-96">
+                        <img src="elemantoar2.png" alt="Instrutora em postura de Yoga Aéreo 2" class="w-full h-full object-cover" data-fallback="Foto em breve" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="reveal bg-white rounded-3xl p-8 md:p-10 border border-cyan-100 shadow-card text-center">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-50 border border-cyan-100 text-elemento-darkTeal text-xs font-bold uppercase tracking-wider mb-4">
+                <span>✨</span> Alunas em Prática
+            </div>
+            <h3 class="text-2xl md:text-3xl font-extrabold text-elemento-slate mb-3">
+                Transformação e Performance das Alunas
+            </h3>
+            <p class="text-gray-600 text-sm md:text-base max-w-xl mx-auto mb-6">
+                Veja o resultado das nossas alunas vivenciando a liberdade e os benefícios do Yoga Aéreo.
+            </p>
+            <div class="rounded-2xl overflow-hidden shadow-lg border border-gray-200 max-w-3xl mx-auto">
+                <img src="elemantoar3.png" alt="Alunas performando Yoga Aéreo" class="w-full h-auto object-cover" data-fallback="Foto em breve" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16 px-4 max-w-3xl mx-auto">
+        <div class="text-center mb-10 reveal">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-50 border border-cyan-100 text-elemento-darkTeal text-xs font-bold uppercase tracking-wider mb-4">
+                <span>💬</span> Dúvidas Frequentes
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-elemento-slate">Perguntas frequentes</h2>
+        </div>
+
+        <div class="space-y-3">
+            <details class="reveal group bg-white rounded-2xl border border-cyan-100 shadow-sm p-5">
+                <summary class="flex items-center justify-between gap-4 cursor-pointer font-bold text-elemento-slate">
+                    Preciso ter experiência com yoga?
+                    <span class="faq-icon text-elemento-teal text-xl transition-transform">+</span>
+                </summary>
+                <p class="mt-3 text-sm text-gray-600 leading-relaxed">Não. O curso foi pensado para quem está começando do zero, com progressão gradual desde o primeiro contato com o tecido.</p>
+            </details>
+            <details class="reveal group bg-white rounded-2xl border border-cyan-100 shadow-sm p-5">
+                <summary class="flex items-center justify-between gap-4 cursor-pointer font-bold text-elemento-slate">
+                    Posso praticar em casa?
+                    <span class="faq-icon text-elemento-teal text-xl transition-transform">+</span>
+                </summary>
+                <p class="mt-3 text-sm text-gray-600 leading-relaxed">Sim. O primeiro módulo ensina a instalação e o ajuste do tecido com segurança. Se tiver dúvidas sobre o seu espaço ou ponto de ancoragem, fale com a gente no WhatsApp antes de comprar.</p>
+            </details>
+            <details class="reveal group bg-white rounded-2xl border border-cyan-100 shadow-sm p-5">
+                <summary class="flex items-center justify-between gap-4 cursor-pointer font-bold text-elemento-slate">
+                    O que vem no Kit Tecido?
+                    <span class="faq-icon text-elemento-teal text-xl transition-transform">+</span>
+                </summary>
+                <p class="mt-3 text-sm text-gray-600 leading-relaxed">Tecido de yoga aéreo homologado, mosquetões, fita de ancoragem e manual, entregues na sua casa.</p>
+            </details>
+            <details class="reveal group bg-white rounded-2xl border border-cyan-100 shadow-sm p-5">
+                <summary class="flex items-center justify-between gap-4 cursor-pointer font-bold text-elemento-slate">
+                    Por quanto tempo tenho acesso ao curso?
+                    <span class="faq-icon text-elemento-teal text-xl transition-transform">+</span>
+                </summary>
+                <p class="mt-3 text-sm text-gray-600 leading-relaxed">O acesso é vitalício e imediato após a confirmação do pagamento, com certificado de conclusão incluso.</p>
+            </details>
+            <details class="reveal group bg-white rounded-2xl border border-cyan-100 shadow-sm p-5">
+                <summary class="flex items-center justify-between gap-4 cursor-pointer font-bold text-elemento-slate">
+                    E se eu não gostar?
+                    <span class="faq-icon text-elemento-teal text-xl transition-transform">+</span>
+                </summary>
+                <p class="mt-3 text-sm text-gray-600 leading-relaxed">Você tem garantia incondicional de 7 dias. É só pedir o reembolso nesse período.</p>
+            </details>
+            <details class="reveal group bg-white rounded-2xl border border-cyan-100 shadow-sm p-5">
+                <summary class="flex items-center justify-between gap-4 cursor-pointer font-bold text-elemento-slate">
+                    Quais as formas de pagamento?
+                    <span class="faq-icon text-elemento-teal text-xl transition-transform">+</span>
+                </summary>
+                <p class="mt-3 text-sm text-gray-600 leading-relaxed">Pix ou cartão de crédito, processados com segurança pelo Mercado Pago. Os planos com kit podem ser parcelados em até 12x.</p>
+            </details>
+            <details class="reveal group bg-white rounded-2xl border border-cyan-100 shadow-sm p-5">
+                <summary class="flex items-center justify-between gap-4 cursor-pointer font-bold text-elemento-slate">
+                    Existem aulas presenciais?
+                    <span class="faq-icon text-elemento-teal text-xl transition-transform">+</span>
+                </summary>
+                <p class="mt-3 text-sm text-gray-600 leading-relaxed">Sim, no estúdio Elemento Ar em Florianópolis (SC). Chame no WhatsApp para saber horários e vagas.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="py-16 px-4 max-w-5xl mx-auto">
+        <div class="reveal rounded-3xl p-10 md:p-14 text-center text-white bg-gradient-to-br from-elemento-darkTeal via-elemento-teal to-elemento-cyan shadow-glow relative overflow-hidden">
+            <div class="absolute -top-20 -right-20 w-72 h-72 bg-white/10 rounded-full blur-2xl pointer-events-none"></div>
+            <h2 class="text-3xl sm:text-4xl font-black mb-4 relative">Pronta para o seu primeiro voo?</h2>
+            <p class="text-white/90 max-w-xl mx-auto mb-8 relative">Garanta sua vaga na nova turma e comece hoje, com acesso imediato e 7 dias de garantia.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center relative">
+                <a href="#planos" class="bg-white text-elemento-darkTeal hover:bg-cyan-50 font-extrabold py-4 px-9 rounded-2xl shadow-lg transition">Ver Planos</a>
+                <a data-whatsapp="Olá! Tenho uma dúvida sobre o curso de Yoga Aéreo" href="#" target="_blank" rel="noopener" class="bg-white/10 hover:bg-white/20 border border-white/40 font-bold py-4 px-8 rounded-2xl transition">Falar no WhatsApp</a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="border-t border-cyan-100 bg-white/70">
+        <div class="max-w-6xl mx-auto px-4 py-10 grid gap-8 md:grid-cols-3 text-sm text-gray-600">
+            <div>
+                <span class="text-xl font-extrabold tracking-tight text-elemento-slate">elemento <span class="text-elemento-teal">ar</span></span>
+                <p class="mt-2 text-xs leading-relaxed">Yoga Aéreo & Autocuidado com Fernanda Lagni. Aulas presenciais em Florianópolis (SC) e turmas on-line para todo o Brasil.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-elemento-slate mb-2">Navegação</h4>
+                <ul class="space-y-1.5 text-xs">
+                    <li><a href="#beneficios" class="hover:text-elemento-teal">Benefícios</a></li>
+                    <li><a href="#curso" class="hover:text-elemento-teal">O Curso</a></li>
+                    <li><a href="#planos" class="hover:text-elemento-teal">Planos</a></li>
+                    <li><a href="#faq" class="hover:text-elemento-teal">Dúvidas</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-elemento-slate mb-2">Contato</h4>
+                <ul class="space-y-1.5 text-xs">
+                    <li><a data-whatsapp="Olá! Vim pelo site do Elemento Ar" href="#" target="_blank" rel="noopener" class="hover:text-elemento-teal">WhatsApp</a></li>
+                    <li><a href="https://instagram.com/elementoar_" target="_blank" rel="noopener" class="hover:text-elemento-teal">Instagram @elementoar_</a></li>
+                    <li><a href="https://instagram.com/fernandalagni" target="_blank" rel="noopener" class="hover:text-elemento-teal">Instagram @fernandalagni</a></li>
+                    <li>Florianópolis • Santa Catarina</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-cyan-100/70 py-4 text-center text-[11px] text-gray-400">
+            © <span id="year"></span> Elemento Ar. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <a data-whatsapp="Olá! Tenho uma dúvida sobre o curso de Yoga Aéreo" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" class="fixed bottom-6 right-6 bg-emerald-500 hover:bg-emerald-600 text-white p-3.5 rounded-full shadow-2xl z-40 flex items-center gap-2 text-xs font-bold transition transform hover:scale-105">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+        <span class="hidden sm:inline">Dúvidas? Fale no WhatsApp</span>
+    </a>
+
+    <!-- CARRINHO -->
+    <div id="cart-modal" onclick="if (event.target === this) closeCart()" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white p-6 shadow-2xl flex flex-col justify-between transform translate-x-full transition-transform duration-300" id="cart-panel" role="dialog" aria-label="Resumo da inscrição">
+            <div>
+                <div class="flex items-center justify-between pb-4 border-b border-gray-100 mb-6">
+                    <h3 class="text-lg font-extrabold text-elemento-slate flex items-center gap-2">
+                        <span>🛒</span> Resumo da Inscrição
+                    </h3>
+                    <button onclick="closeCart()" aria-label="Fechar" class="text-gray-400 hover:text-gray-600 font-bold text-xl p-1">✕</button>
+                </div>
+
+                <div id="cart-items" class="space-y-4">
+                    <p class="text-gray-400 text-center py-8 text-sm">Nenhum pacote selecionado ainda.</p>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-100 pt-4">
+                <div class="flex justify-between items-center mb-4 text-base font-bold text-elemento-slate">
+                    <span>Valor Total:</span>
+                    <span id="cart-total" class="text-xl font-extrabold text-elemento-teal">R$ 0,00</span>
+                </div>
+
+                <button onclick="goToCheckout()" id="checkout-btn" disabled class="w-full bg-elemento-teal hover:bg-elemento-darkTeal disabled:bg-gray-300 text-white font-extrabold py-4 rounded-xl transition shadow-lg flex items-center justify-center gap-2 text-sm">
+                    <span>Ir para Checkout Seguro</span>
+                </button>
+
+                <p class="text-[11px] text-gray-400 text-center mt-3">
+                    🔒 Pagamento processado via Mercado Pago (Pix/Cartão)
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Configuração: troque aqui o número de WhatsApp e os links de checkout do Mercado Pago.
+        const CONFIG = {
+            whatsapp: '5548999999999',
+            plans: {
+                curso: { title: 'Curso Completo', price: 89.90, checkoutUrl: 'https://mpago.la/LINK_OPCAO_1' },
+                kit: { title: 'Curso + Tecido e Manual', price: 649.90, checkoutUrl: 'https://mpago.la/LINK_OPCAO_2' },
+                vip: { title: 'Curso + Tecido + Aula On-line 1h', price: 769.90, checkoutUrl: 'https://mpago.la/LINK_OPCAO_3' }
+            }
+        };
+
+        const formatBRL = (value) => value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+
+        document.querySelectorAll('[data-whatsapp]').forEach((link) => {
+            link.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(link.dataset.whatsapp)}`;
+        });
+
+        document.querySelectorAll('img[data-fallback]').forEach((img) => {
+            const showFallback = () => {
+                const placeholder = document.createElement('div');
+                placeholder.className = 'img-fallback w-full h-full';
+                placeholder.setAttribute('role', 'img');
+                placeholder.setAttribute('aria-label', img.alt);
+                placeholder.innerHTML = '<span style="font-size:2rem">🕊️</span>';
+                placeholder.append(document.createTextNode(img.dataset.fallback));
+                img.replaceWith(placeholder);
+            };
+            if (img.complete && img.naturalWidth === 0) showFallback();
+            else img.addEventListener('error', showFallback, { once: true });
+        });
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const isHidden = menu.classList.toggle('hidden');
+            document.getElementById('menu-btn').setAttribute('aria-expanded', String(!isHidden));
+        }
+
+        document.querySelectorAll('#mobile-menu a').forEach((link) => {
+            link.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+        });
+
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+        } else {
+            document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-visible'));
+        }
+
+        let cart = [];
+
+        function addToCart(planId) {
+            cart = [CONFIG.plans[planId]];
+            updateCartUI();
+            openCart();
+        }
+
+        function removeFromCart() {
+            cart = [];
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const container = document.getElementById('cart-items');
+            const totalEl = document.getElementById('cart-total');
+            const countEl = document.getElementById('cart-count');
+            const checkoutBtn = document.getElementById('checkout-btn');
+
+            countEl.innerText = cart.length;
+
+            if (cart.length === 0) {
+                container.innerHTML = `<p class="text-gray-400 text-center py-8 text-sm">Nenhum pacote selecionado ainda.</p>`;
+                totalEl.innerText = formatBRL(0);
+                checkoutBtn.disabled = true;
+                return;
+            }
+
+            const item = cart[0];
+            container.innerHTML = `
+                <div class="p-4 rounded-2xl bg-cyan-50/60 border border-cyan-100 flex justify-between items-center">
+                    <div>
+                        <h4 class="font-bold text-sm text-elemento-slate">${item.title}</h4>
+                        <p class="text-xs text-elemento-teal font-extrabold mt-1">${formatBRL(item.price)}</p>
+                    </div>
+                    <button onclick="removeFromCart()" class="text-red-400 hover:text-red-600 text-xs font-bold">Remover</button>
+                </div>
+            `;
+
+            totalEl.innerText = formatBRL(item.price);
+            checkoutBtn.disabled = false;
+        }
+
+        function toggleCart() {
+            const modal = document.getElementById('cart-modal');
+            if (modal.classList.contains('opacity-0')) { openCart(); } else { closeCart(); }
+        }
+
+        function openCart() {
+            document.getElementById('cart-modal').classList.remove('opacity-0', 'pointer-events-none');
+            document.getElementById('cart-panel').classList.remove('translate-x-full');
+        }
+
+        function closeCart() {
+            document.getElementById('cart-modal').classList.add('opacity-0', 'pointer-events-none');
+            document.getElementById('cart-panel').classList.add('translate-x-full');
+        }
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') closeCart();
+        });
+
+        function goToCheckout() {
+            if (cart.length === 0) return;
+            window.location.href = cart[0].checkoutUrl;
+        }
+    </script>
+</body>
+</html>
